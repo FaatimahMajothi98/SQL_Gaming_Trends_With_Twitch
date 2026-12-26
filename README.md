@@ -1,3 +1,6 @@
+<img width="825" height="413" alt="image" src="https://github.com/user-attachments/assets/b8eb9891-ac6f-412b-9ed4-cac25f88c42b" />
+
+
 # SQL Data Analysis Gaming Trends with Twitch Data
 **By Faatimah Majothi**
 
